@@ -162,12 +162,16 @@ export default function Sidebar({
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: 4 }}>
             <div className="font-mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: '#8A7A6B' }}>
-              <span>YouTube</span>
-              <span style={{ color: '#2A2420' }}>@pawanbothra</span>
+              <span>LinkedIn</span>
+              <a href="https://www.linkedin.com/in/pawanbothra7/" target="_blank" rel="noopener noreferrer" style={{ color: '#2A2420', textDecoration: 'none' }}>pawanbothra7</a>
             </div>
             <div className="font-mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: '#8A7A6B' }}>
-              <span>LinkedIn</span>
-              <span style={{ color: '#2A2420' }}>pawanbothra</span>
+              <span>Email</span>
+              <a href="mailto:aipawanbothra@gmail.com" style={{ color: '#2A2420', textDecoration: 'none' }}>aipawanbothra@gmail.com</a>
+            </div>
+            <div className="font-mono" style={{ display: 'flex', justifyContent: 'space-between', fontSize: 11, color: '#8A7A6B' }}>
+              <span>Phone</span>
+              <a href="tel:9595397474" style={{ color: '#2A2420', textDecoration: 'none' }}>9595397474</a>
             </div>
           </div>
 
