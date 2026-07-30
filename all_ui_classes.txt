@@ -1,0 +1,108 @@
+absolute -translate-x-1/2 -translate-y-1/2 rounded-full border px-2.5 py-1 font-mono text-xs transition-all ${e.includes(n.w)?
+absolute -translate-x-1/2 -translate-y-1/2 rounded-full border px-3 py-1.5 text-xs font-medium transition-all ${s?
+absolute inset-0 h-full w-full
+absolute inset-0 h-full w-full -z-0
+animate-in-up mx-auto w-full max-w-[760px] px-6 py-10 md:px-12 md:py-14
+animate-in-up rounded-lg bg-white border border-sand px-3 py-1.5 text-sm text-ink
+animate-in-up rounded-lg border border-sand bg-paper px-3 py-2 text-sm
+border-b border-sand px-6 py-6
+border-t border-sand px-6 py-4
+fixed inset-0 z-30 bg-black/30 lg:hidden
+fixed left-0 top-0 z-40 flex h-full w-[280px] flex-col border-r border-sand bg-white transition-transform lg:sticky lg:translate-x-0 ${n?
+flex flex-col gap-1
+flex flex-col items-center gap-1
+flex flex-wrap items-end gap-2 rounded-xl bg-paper p-5
+flex gap-2
+flex justify-between text-[11px] font-mono text-muted-ink mb-3
+flex justify-between text-[11px] text-muted-ink font-mono mb-1
+flex min-h-[9rem] flex-col gap-1.5 rounded-xl border-2 border-dashed border-sand bg-paper p-3
+flex min-h-screen w-full bg-paper
+flex w-full items-center justify-between rounded-lg px-3 py-2 text-left transition-colors hover:bg-paper
+flex-1 overflow-y-auto px-3 py-4
+font-display text-[13.5px] font-semibold text-ink
+font-display text-[22px] font-semibold leading-tight text-ink
+font-display text-[36px] md:text-[44px] font-semibold leading-[1.05] text-ink
+font-mono text-[10px] uppercase tracking-wide text-clay-dark
+font-mono text-[10px] uppercase tracking-wider text-muted-ink
+font-mono text-sm ${t===n.focus?
+font-mono text-xs text-muted-ink
+font-semibold
+grid gap-3 sm:grid-cols-2
+group flex flex-col items-end
+group flex flex-col items-start
+group flex items-center gap-2 text-[12.5px] text-muted-ink hover:text-clay-dark
+h-2 w-full rounded-full bg-sand overflow-hidden
+h-full rounded-full bg-clay transition-all duration-700
+mb-1
+mb-2 flex items-center justify-between
+mb-2 font-mono text-[10px] uppercase tracking-wider text-muted-ink
+mb-2 font-mono text-[11px] uppercase tracking-wider text-clay-dark
+mb-2 font-mono text-sm text-muted-ink
+mb-3 flex items-center gap-2 font-mono text-[11px] uppercase tracking-wider text-clay
+mb-3 text-sm text-muted-ink font-mono
+mb-4 flex flex-wrap gap-2
+mb-4 font-mono text-[11px] uppercase tracking-wider text-clay
+mb-4 inline-flex rounded-full border border-sand bg-paper p-1
+mb-6 inline-flex items-center gap-2 rounded-full border border-sand bg-white px-3 py-1.5 text-xs font-medium text-ink lg:hidden
+min-h-screen flex-1 overflow-y-auto
+ml-2 mt-0.5 flex flex-col gap-0.5 border-l border-sand pl-3
+mt-1.5 font-mono text-[11px] uppercase tracking-wider text-clay
+mt-14 flex items-center justify-between border-t border-sand pt-6
+mt-2 min-h-[1.2rem] text-center text-xs text-muted-ink
+mt-2 text-xs text-muted-ink
+mt-3 flex flex-col gap-1.5
+mt-3 flex items-center justify-between
+mt-3 min-h-[1.5rem] text-sm text-muted-ink
+mt-3 min-h-[2.5rem] rounded-lg bg-paper px-3 py-2 text-sm text-ink
+mt-3 rounded-lg bg-clay/10 px-3 py-2 text-xs font-medium text-clay-dark
+mt-3 rounded-md border border-clay px-3 py-1.5 text-xs font-medium text-clay-dark hover:bg-clay/10
+mt-3 text-[17px] md:text-[19px] leading-snug text-clay-dark font-medium
+mt-3 text-xs text-muted-ink
+mt-4
+mt-4 animate-in-up rounded-xl border border-sand bg-paper p-4
+mt-4 flex flex-wrap gap-1.5
+mt-4 grid grid-cols-2 gap-2 sm:grid-cols-4
+mt-5 rounded-xl border border-[#D9C08A] bg-[#FBF3DE] px-5 py-4
+mt-6 text-[15.5px] leading-[1.7] text-muted-ink
+mt-7 rounded-2xl border-l-[3px] border-clay bg-clay-light/40 px-6 py-5 md:px-7 md:py-6
+mt-7 text-[16px] md:text-[17px] leading-[1.7] text-ink/90
+mt-9
+relative aspect-[16/10] w-full overflow-hidden rounded-xl bg-paper
+relative flex h-56 items-center justify-center
+rounded-2xl border border-sand bg-white p-5 md:p-6 shadow-sm
+rounded-full border px-3 py-1 text-xs font-medium transition-colors ${e===r?
+rounded-full px-4 py-1.5 text-xs font-medium transition-colors ${e===n?
+rounded-lg border border-dashed border-teal/40 bg-teal/5 px-3 py-2 text-xs text-teal font-mono
+rounded-md bg-clay px-3 py-1.5 text-xs font-medium text-white hover:bg-clay-dark
+rounded-md bg-clay px-4 py-2 text-xs font-medium text-white hover:bg-clay-dark
+rounded-md bg-clay px-4 py-2 text-xs font-medium text-white hover:bg-clay-dark disabled:opacity-50
+rounded-md px-2 py-1 font-mono text-sm ${g[t%g.length]}
+rounded-md px-2.5 py-1.5 text-left text-[13px] transition-colors ${l?
+rounded-md px-3 py-1.5 text-xs text-muted-ink hover:text-ink
+rounded-xl bg-paper p-4 font-mono text-sm
+rounded-xl bg-paper p-4 text-sm
+rounded-xl bg-paper p-4 text-sm space-y-2
+rounded-xl border p-3 text-center transition-all duration-300 ${e===n?
+rounded-xl border p-4 text-left text-sm transition-all ${e===n.id?
+text-[14.5px] leading-[1.65] text-[#7A5E1E]
+text-[16px] md:text-[17px] leading-[1.7] text-ink
+text-clay text-[10px] transition-transform ${a[n.id]?
+text-clay-dark
+text-clay-dark font-medium
+text-ink mb-1
+text-ink mb-3
+text-muted-ink
+text-sand
+text-sm font-medium text-ink group-hover:text-clay-dark
+text-sm text-ink
+text-teal
+text-teal font-medium
+text-xs
+text-xs font-normal
+text-xs text-muted-ink
+truncate group-hover:underline
+w-16 shrink-0 font-medium
+w-2 rounded-full bg-clay transition-all duration-500
+w-full accent-[#C8674C]
+w-full rounded-lg border border-sand bg-paper px-3 py-2 font-mono text-sm text-ink outline-none focus:border-clay
+z-10 flex h-20 w-20 items-center justify-center rounded-full border-2 border-clay bg-clay/10 font-mono text-[10px] font-bold text-clay-dark text-center

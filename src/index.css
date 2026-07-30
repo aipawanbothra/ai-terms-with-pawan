@@ -1,0 +1,190 @@
+@import url('https://fonts.googleapis.com/css2?family=Iowan+Old+Style:ital,wght@0,400;0,600;0,700;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap');
+
+:root {
+  --bg-paper: #FAF5EC;
+  --bg-sidebar: #FFFFFF;
+  --bg-analogy: #F4ECE1;
+  --text-ink: #2A2420;
+  --text-muted: #8A7A6B;
+  --text-terracotta: #C8674C;
+  --border-sand: #E9DFD0;
+  --accent-clay: #C8674C;
+  --accent-clay-dark: #A14E36;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html, body, #root {
+  min-height: 100%;
+  height: 100%;
+  background-color: var(--bg-paper);
+  color: var(--text-ink);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Typography Utility Classes */
+.font-serif {
+  font-family: 'Iowan Old Style', Georgia, 'Times New Roman', serif;
+}
+
+.font-sans {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E9DFD0;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #C8674C;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Button hover states */
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+/* Focus styles */
+input:focus {
+  outline: none;
+  border-color: #C8674C !important;
+}
+
+/* Selection */
+::selection {
+  background-color: rgba(200, 103, 76, 0.2);
+  color: #C8674C;
+}
+
+/* Sidebar nav item hover */
+.sidebar-item:hover {
+  background-color: #FAF5EC;
+  color: #2A2420;
+}
+
+.sidebar-item-active {
+  background-color: #C8674C;
+  color: #FFFFFF;
+}
+
+/* Search clear button hover */
+.search-clear:hover {
+  color: #2A2420;
+}
+
+/* Bookmark button hover */
+.btn-bookmark:hover {
+  color: #C8674C;
+  border-color: #C8674C;
+}
+
+/* Quiz option hover */
+.quiz-option:hover:not(:disabled) {
+  background-color: #FDFBF7;
+}
+
+/* Action button hovers */
+.btn-terracotta:hover {
+  background-color: #A14E36;
+}
+
+.btn-white:hover {
+  background-color: #FDFBF7;
+}
+
+.btn-group-name:hover {
+  color: #C8674C;
+}
+
+/* Speaker button hover */
+.btn-speaker:hover {
+  background-color: #C8674C;
+  color: white;
+}
+
+/* Mobile backdrop */
+.sidebar-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 30;
+  background-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.animate-bounce {
+  animation: bounce 1s infinite;
+}
+
+/* Flashcard 3D effect */
+.flashcard-container {
+  perspective: 1000px;
+}
+
+.flashcard-inner {
+  transition: transform 0.5s;
+  transform-style: preserve-3d;
+}
+
+.flashcard-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front,
+.flashcard-back {
+  backface-visibility: hidden;
+}
+
+.flashcard-back {
+  transform: rotateY(180deg);
+}
+
+/* Responsive sidebar hide */
+@media (max-width: 1023px) {
+  .sidebar-desktop-only {
+    display: none;
+  }
+}
